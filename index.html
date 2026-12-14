@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Alpine Rush — APEX 山岳競速</title>
+<link rel="icon" href="/alpine-rush-gt/mark.svg"><link rel="preload" as="image" href="/alpine-rush-gt/cover.png">
+  <script type="module" crossorigin src="/alpine-rush-gt/assets/index-tKu1PZhr.js"></script>
+  <link rel="stylesheet" crossorigin href="/alpine-rush-gt/assets/index-D5OR_S0W.css">
+</head>
+<body>
+<canvas id="screen"></canvas>
+<main id="menu">
+<header>
+<div class="brand"><img src="/alpine-rush-gt/mark.svg">APEX</div>
+<div class="actions">
+<button aria-label="音效" title="音效 M" id="sound"></button>
+<button aria-label="全螢幕" title="全螢幕 F" id="full" data-icon="Maximize"></button>
+<button aria-label="設定" title="設定" id="settings" data-icon="Settings"></button>
+</div>
+</header>
+<section id="hero">
+<div class="kicker"><i class="swiss"></i> SWISS ALPS <b></b></div>
+<svg id="title" role="img" aria-label="Alpine Rush" viewBox="0 0 502 193" fill="currentColor" fill-rule="evenodd">
+<g transform="translate(42,2) skewX(-12)">
+<path d="M0 88 28 0H69L93 88H62L59 73H33L29 88ZM38 54H55L48 21Z M97 0H126V66H161V88H97Z M168 0H228Q247 0 247 19V43Q247 61 228 61H197V88H168Z M197 20V41H215Q219 41 219 37V24Q219 20 215 20Z M255 0H284V88H255Z M293 0H325L349 45V0H376V88H345L320 43V88H293Z M385 0H455V21H414V33H451V54H414V67H455V88H385Z"/>
+<g transform="translate(0,98)" fill="var(--yellow)">
+<path d="M0 0H62Q81 0 81 19V37Q81 51 67 53L86 89H53L38 58H29V89H0Z M29 20V39H48Q52 39 52 35V24Q52 20 48 20Z M90 0H119V62Q119 68 125 68H136Q142 68 142 62V0H171V68Q171 89 150 89H111Q90 89 90 68Z M179 60H207V65Q207 69 211 69H227Q231 69 231 65V61Q231 57 225 56L197 50Q180 47 180 31V19Q180 0 200 0H238Q257 0 257 18V28H229V24Q229 20 225 20H212Q208 20 208 24V26Q208 30 213 31L242 37Q259 40 259 57V70Q259 89 239 89H198Q179 89 179 71Z M267 0H296V32H319V0H348V89H319V55H296V89H267Z"/>
+<path d="M362 0H387L378 89H353Z"/><path opacity=".68" d="M398 0H418L409 89H389Z"/><path opacity=".38" d="M429 0H443L434 89H420Z"/>
+</g></g></svg>
+<div class="modes">
+<button class="primary racebtn" id="start"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M2 22V3Q7 0 13 3T22 3V16Q17 18 12 16T4 16V22ZM4 4V8L8 7.5V3.5ZM8 7.5V12L12 13V8.5ZM12 4.5V8.5L16 10V6ZM16 10V14L20 14V10Z" fill-rule="evenodd"/></svg><span>單人競速</span><i data-icon="ChevronsRight"></i></button>
+<button class="racebtn" id="multi"><i data-icon="Users"></i><span>多人連線</span><i data-icon="ChevronsRight"></i></button>
+</div>
+</section>
+<footer>
+<button id="event" title="賽事設定"><canvas id="route" width="210" height="132"></canvas><div><strong>富爾卡山口</strong><small>FURKA PASS</small></div>
+<div class="conditions"><span>5.61 <em>KM</em></span><span id="laps"></span><span id="weather"></span></div><i data-icon="SlidersHorizontal"></i></button>
+<button id="help"><i data-icon="Keyboard"></i>操作說明</button>
+</footer>
+</main>
+<div id="hud" hidden>
+<div class="podium"><div class="status"><span>排名</span><b id="position"></b><span>圈數</span><b id="lap"></b></div><div id="ranks"></div></div>
+<div class="clock"><div id="time">00:00.000</div><small id="best"></small></div>
+<div class="actions"><button id="view" aria-label="切換視角 C" data-icon="Camera"></button><button id="pause" aria-label="暫停" data-icon="Pause"></button></div>
+<canvas id="map" width="440" height="400"></canvas>
+<div id="gauge"><span id="speed"></span><div><b id="gear"></b>KM/H</div><section><div id="rev"></div></section><small id="rpm"></small></div>
+<div id="count"></div><div id="hint"></div>
+<div id="touch"><div><button data-key="KeyA" data-icon="ChevronLeft"></button><button data-key="KeyD" data-icon="ChevronRight"></button></div><div><button data-key="Space" data-icon="CircleParking"></button><button data-key="KeyS" data-icon="ChevronDown"></button><button data-key="KeyW" data-icon="ChevronUp"></button></div></div>
+</div>
+<div id="overlay" hidden><section id="panel"></section></div>
+<div id="toast" hidden></div></body></html>

@@ -1,0 +1,22 @@
+Terrain assets
+==============
+
+The terrain mesh and its world-space surface map were generated for this
+game by tools/landscape.py using the alignment in src/track.js. Pine trees
+and roadside grasses are rendered by tools/trees.py. All of these assets
+are already packaged. Regeneration is optional and requires Python 3,
+NumPy, SciPy, Pillow and the project's regular Node dependencies.
+
+Two detail textures are modified extracts of Poly Haven assets, under CC0
+(https://creativecommons.org/publicdomain/zero/1.0/).
+
+limestone.jpg
+Rock Face 03 by Dario Barresi and Rico Cilliers
+https://polyhaven.com/a/rock_face_03
+
+turf.jpg
+Sparse Grass by Amal Kumar
+https://polyhaven.com/a/sparse_grass
+
+Both sources were converted to monochrome, normalized and resampled for
+real-time use. The game makes no requests to Poly Haven at runtime.
